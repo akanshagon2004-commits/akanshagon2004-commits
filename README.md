@@ -1,16 +1,41 @@
 ## Hi there 👋
 
-<!--
-**akanshagon2004-commits/akanshagon2004-commits** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi 👋 I'm Akansha
 
-Here are some ideas to get you started:
+## Full-Stack Developer | Fresher
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a MCA student passionate about building backend applications.
+
+## Tech Stack
+
+☕ Java  
+⚡ Spring Boot  
+🗄 PostgreSQL  
+🛢 MySQL  
+🌐 REST API  
+🔧 Git & GitHub  
+💻 HTML CSS JavaScript
+Python
+React
+
+## Projects
+
+### Booking Management System
+java + Spring Boot + PostgreSQL based booking application.
+
+### Electricity Billing System
+Java Swing + MySQL desktop application.
+
+### Netflix Clone
+HTML + CSS + JavaScript + React
+
+## Currently Learning
+
+- Spring Security
+- System Design
+- Cloud Basics
+- BigQuery
+
+## Connect With Me
+
+LinkedIn: www.linkedin.com/in/akansha-gondane-1ab960213
